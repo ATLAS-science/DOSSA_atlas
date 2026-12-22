@@ -1,0 +1,11 @@
+# DOSSA 2026 (8th DOSSA), held with MICRO 2026
+# source: https://prism.sejong.ac.kr/dossa-8/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Gi-Ho Park {Gi-Ho Park Dblpdexfbd} [organizer]; Jaewoong Sim {Jaewoong Sim Dblpcfxbajff} [organizer]
+@session Programme | 
+@invited A Structured Approach to the Hardware/Software Co-Design of an AI-Accelerator | Joel S. Emer {Joel S. Emer Dblphdxccdb}
+@invited Programming Furiosa RNGD | Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+NCC-GNN: Near-Cache Compute for Efficient Graph Neural Network Acceleration on GPUs | Cory Davis {Cory Davis Dblpejxbaegh}; Patrick Stockton; Jeeho Ryoo {Jeeho Ryoo Dblpbcbxccib}; Eugene John {Eugene John Dblpcaxbfbh}
+@invited Rethinking What AI Hardware Needs to Remember | Daichi Fujiki {Daichi Fujiki Dblpbhhxhbif}
+Evaluating Warp Schedulers for Graphics Workloads | Aurora Tomás {Aurora Tomás Dblpdjcxddhi}; Juan L. Aragón {Juan L. Aragón Dblphfxffjb}; Antonio González {Antonio González Dblpgxantoniogonzalezb}

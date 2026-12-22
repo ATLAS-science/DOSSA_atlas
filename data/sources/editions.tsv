@@ -1,0 +1,10 @@
+# One row per edition of DOSSA. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2018	1	micro	October 21, 2018	Fukuoka, Japan	https://prism.sejong.ac.kr/dossa-1/
+2	2019	2	isca	June 23, 2019	Phoenix, AZ, USA	https://prism.sejong.ac.kr/dossa-2/
+3	2021	3	hpca	February 28, 2021	online (Seoul, Korea)	https://prism.sejong.ac.kr/dossa-3/
+4	2022	4	hpca	April 2, 2022	online	https://prism.sejong.ac.kr/dossa-4/
+5	2023	5	isca	June 17, 2023	Orlando, FL, USA	https://prism.sejong.ac.kr/dossa-5/
+6	2024	6	isca	June 30, 2024	Buenos Aires, Argentina	https://prism.sejong.ac.kr/dossa-6/
+7	2025	7	micro	October 18-22, 2025	Seoul, Korea	https://prism.sejong.ac.kr/dossa-7/
+8	2026	8	micro	October 31 - November 4, 2026	Athens, Greece	https://prism.sejong.ac.kr/dossa-8/

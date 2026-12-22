@@ -1,0 +1,70 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,dossa2018.txt
+1,2018,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer),Organizers,,dossa2018.txt
+1,2018,session,Programme,,,,dossa2018.txt
+1,2018,invited,DOM: Domain-Specific SoC Design for Self-Driving Technology,Shinpei Kato,Programme,,dossa2018.txt
+1,2018,paper,DnnWeaver v2.0: From Tensors to FPGAs,Hardik Sharma; Jongse Park; Balavinayagam Samynathan; Behnam Robatmili; Shahrzad Mirkhani; Hadi Esmaeilzadeh,Programme,,dossa2018.txt
+1,2018,paper,"MLPAT: A Power, Area, Timing Modeling Framework for Machine Learning Accelerators",Tianqi Tang; Sheng Li; Yuan Xie; Norm Jouppi,Programme,,dossa2018.txt
+1,2018,invited,Aerial Robotics for Computer Architects,Vijay Janapa Reddi,Programme,,dossa2018.txt
+1,2018,paper,Autonomous Flight Simulation of Unmanned Aerial Vehicles with Deep-Q-Network,Jitae Yun; Su-Kyung Yoon; Shin-Dug Kim,Programme,,dossa2018.txt
+2,2019,session,Organizers,,,,dossa2019.txt
+2,2019,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer),Organizers,,dossa2019.txt
+2,2019,session,Programme,,,,dossa2019.txt
+2,2019,invited,Reducing software friction for heterogenous systems with Revere-AMU,Rob Dimond,Programme,,dossa2019.txt
+2,2019,invited,Near data processing for AI & Big data – Data hierarchy,Eui-cheol Lim,Programme,,dossa2019.txt
+2,2019,invited,Self-Aware Swarm Computing Architectures: Domain-Specific Applications,Pradip Bose,Programme,,dossa2019.txt
+2,2019,invited,Real-Time Neural Network Inference at the Edge,Marat Dukhan,Programme,,dossa2019.txt
+2,2019,invited,AI Engine in the Xilinx Adaptive Compute Acceleration Platform (ACAP),Vinod Kathail,Programme,,dossa2019.txt
+3,2021,session,Organizers,,,,dossa2021.txt
+3,2021,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer),Organizers,,dossa2021.txt
+3,2021,session,Programme,,,,dossa2021.txt
+3,2021,talk,Challenges with On-Device ML at Scale,Dong Hyuk Woo,Programme,,dossa2021.txt
+3,2021,talk,The eTIE Language Extension - Agile for Domain-Specific Accelerator Design,He Xiao,Programme,,dossa2021.txt
+3,2021,talk,On-Device AI for Mobile and Consumer Devices: From DNN Model Compressions to Domain-Specific Accelerators,Daehyun Kim,Programme,,dossa2021.txt
+3,2021,paper,STOMP: Agile Evaluation of Scheduling Policies in Heterogeneous Multi-Processors,Augusto Vega; John-David Wellman; Hubertus Franke; Alper Buyuktosunoglu; Pradip Bose; Aporva Amarnath; Hiwot Kassa; Subhankar Pal; Ronald Dreslinski,Programme,,dossa2021.txt
+3,2021,paper,Secure and Resilient SoCs for Autonomous Vehicles,Pradip Bose; Augusto Vega; Sarita Adve; Vikram Adve; Sasa Misailovic; Luca Carloni; Ken Shepard; David Brooks; Vijay Janapa Reddi; Gu-Yeon Wei,Programme,,dossa2021.txt
+4,2022,session,Organizers,,,,dossa2022.txt
+4,2022,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer),Organizers,,dossa2022.txt
+4,2022,session,Programme,,,,dossa2022.txt
+4,2022,invited,Wafer-Scale Processors for AI and HPC,Rob Schreiber,Programme,,dossa2022.txt
+4,2022,invited,Tiny Machine Learning (TinyML) for Domain-Specific Systems,Vijay Janapa Reddi,Programme,,dossa2022.txt
+4,2022,paper,Leveraging Routing Information to Enable Efficient Memory System Management of ScanMatch in Autonomous Vehicles,Hengyu Zhao; Haolan Liu; Pingfan Meng; Yubo Zhang; Michael Wu; Tiancheng Lou; Jishen Zhao,Programme,,dossa2022.txt
+4,2022,paper,Accelerating Data Analytics near Memory: A k-NN Search Case Study,Minho Ha; Jungmin Choi; Donguk Moon; Taeyoung Ahn; Joonseop Sim; Byungil Koh; Eui-cheol Lim; Kyoung Park,Programme,,dossa2022.txt
+4,2022,invited,"Introduction to SAPEON, an Inference Specific AI Accelerator and its Use Cases from Cloud to Automotive",Moo-Kyoung Chung,Programme,,dossa2022.txt
+4,2022,paper,Mask-Net: A Hardware-efficient Object Detection Network with Masked Region Proposals,Hanqiu Chen; Cong Hao,Programme,,dossa2022.txt
+4,2022,paper,A Generic FPGA Accelerator Framework for Ultra-Fast GNN Inference,Rishov Sarkar; Cong Hao,Programme,,dossa2022.txt
+4,2022,paper,DynaaDCP: Dynamic Navigation of Autonomous Agents for Distributed Capture Processing,Sam Jijina; Ramyad Hadidi; Jun Chen; Zhen Jiang; Ashutosh Dhekne; Hyesoon Kim,Programme,,dossa2022.txt
+4,2022,invited,PIM and various Computational Memory Solutions,Eui-cheol Lim,Programme,,dossa2022.txt
+5,2023,session,Organizers,,,,dossa2023.txt
+5,2023,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer); Jaewoong Sim (organizer),Organizers,,dossa2023.txt
+5,2023,session,Programme,,,,dossa2023.txt
+5,2023,invited,Cost-effective GPT inference accelerator using AiM (SK hynix's PIM),Eui-cheol Lim,Programme,,dossa2023.txt
+5,2023,invited,Exploring Processing-in-Memory for memory-bound applications in computing systems,Byeongho Kim,Programme,,dossa2023.txt
+5,2023,invited,Breaking Barriers: Embracing Machine Learning for the Next Generation of Domain Specific Accelerators,Amir Yazdanbakhsh,Programme,,dossa2023.txt
+6,2024,session,Organizers,,,,dossa2024.txt
+6,2024,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer); Jaewoong Sim (organizer),Organizers,,dossa2024.txt
+6,2024,session,Programme,,,,dossa2024.txt
+6,2024,invited,Understanding the limits of Data Movement Energy,Angshuman Parashar,Programme,,dossa2024.txt
+6,2024,paper,Understanding and Characterization of Pangenomics,Noah Kaplan; Yufeng Gu; Reetuparna Das,Programme,,dossa2024.txt
+6,2024,invited,Analog MVM Accelerators: Architectural Challenges and Opportunity,Ben Feinberg,Programme,,dossa2024.txt
+6,2024,invited,On-Device Computing: Rain AI's Mission for Energy-Efficient AI Hardware,Ramyad Hadidi,Programme,,dossa2024.txt
+6,2024,paper,NoC-level Threat Monitoring in Domain-Specific Heterogeneous SoCs with SoCurity,Naorin Hossain; Alper Buyuktosunoglu; John-David Wellman; Pradip Bose; Margaret Martonosi,Programme,,dossa2024.txt
+6,2024,paper,Towards Generalized On-Chip Communication for Programmable Accelerators in Heterogeneous Architectures,Joseph Zuckerman; John-David Wellman; Ajay Vanamali; Manish Shankar; Gabriele Tombesi; Karthik Swaminathan; Mohit Kapur; Robert Philhower; Pradip Bose; Luca Carloni,Programme,,dossa2024.txt
+6,2024,invited,Real-world Implementation and Future of AI Acceleration Systems based on Processing-in-Memory,Byeongho Kim,Programme,,dossa2024.txt
+7,2025,session,Organizers,,,,dossa2025.txt
+7,2025,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer); Jaewoong Sim (organizer),Organizers,,dossa2025.txt
+7,2025,session,Programme,,,,dossa2025.txt
+7,2025,keynote,Generative Optimization at Scale: Practical Techniques for Sustainable Hyperscale Operations,Amir Yazdanbakhsh,Programme,,dossa2025.txt
+7,2025,keynote,The Era of Reasoning-Driven AI Models: Challenges and Opportunities in AI Computing,Dongsoo Lee,Programme,,dossa2025.txt
+7,2025,keynote,Breaking the $/token barrier in LLM service: attention offloading with PIM-GPU heterogeneous system,Eui-cheol Lim,Programme,,dossa2025.txt
+7,2025,invited,From Domain-Specific Architectures to Domain-Specific Systems in the Chiplet Era,Jiho Kim,Programme,,dossa2025.txt
+7,2025,paper,Memoization: Accelerating MCD BNN by Attribution-Based Dynamic Precision Scaling,Huiwon Choi; Myoungsoo Jung,Programme,,dossa2025.txt
+7,2025,paper,Sargantana: An Open RISC-V Processor for HW/SW Co-Design of Domain-Specific Accelerators,Narcís Rodas; Max Doblas; Víctor Soria-Pardos; Santiago Marco-Sola; Miquel Moretó,Programme,,dossa2025.txt
+8,2026,session,Organizers,,,,dossa2026.txt
+8,2026,talk,Organizing committee,Hyesoon Kim (organizer); Gi-Ho Park (organizer); Jaewoong Sim (organizer),Organizers,,dossa2026.txt
+8,2026,session,Programme,,,,dossa2026.txt
+8,2026,invited,A Structured Approach to the Hardware/Software Co-Design of an AI-Accelerator,Joel S. Emer,Programme,,dossa2026.txt
+8,2026,invited,Programming Furiosa RNGD,Jeehoon Kang,Programme,,dossa2026.txt
+8,2026,paper,NCC-GNN: Near-Cache Compute for Efficient Graph Neural Network Acceleration on GPUs,Cory Davis; Patrick Stockton; Jeeho Ryoo; Eugene John,Programme,,dossa2026.txt
+8,2026,invited,Rethinking What AI Hardware Needs to Remember,Daichi Fujiki,Programme,,dossa2026.txt
+8,2026,paper,Evaluating Warp Schedulers for Graphics Workloads,Aurora Tomás; Juan L. Aragón; Antonio González,Programme,,dossa2026.txt

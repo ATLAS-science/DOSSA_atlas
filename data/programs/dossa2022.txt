@@ -1,0 +1,15 @@
+# DOSSA 2022 (4th DOSSA), held with HPCA 2022
+# source: https://prism.sejong.ac.kr/dossa-4/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Gi-Ho Park {Gi-Ho Park Dblpdexfbd} [organizer]
+@session Programme | 
+@invited Wafer-Scale Processors for AI and HPC | Rob Schreiber {Rob Schreiber Dblpcaxdabj}
+@invited Tiny Machine Learning (TinyML) for Domain-Specific Systems | Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}
+Leveraging Routing Information to Enable Efficient Memory System Management of ScanMatch in Autonomous Vehicles | Hengyu Zhao {Hengyu Zhao Dblpbggxdddi}; Haolan Liu {Haolan Liu Dblpcedxhcdg}; Pingfan Meng {Pingfan Meng Dblpbcexhcfb}; Yubo Zhang {Yubo Zhang Dblpdfxdejeyb}; Michael Wu; Tiancheng Lou {Tiancheng Lou Dblphexeghh}; Jishen Zhao {Jishen Zhao Dblpggxidbe}
+Accelerating Data Analytics near Memory: A k-NN Search Case Study | Minho Ha {Minho Ha Dblpcadxicff}; Jungmin Choi {Jungmin Choi Dblpgixiggb}; Donguk Moon {Donguk Moon Dblpdcixigbg}; Taeyoung Ahn {Taeyoung Ahn Dblpbdbxfeea}; Joonseop Sim {Joonseop Sim Dblpcbbxaafc}; Byungil Koh {Byungil Koh Dblpdcixicgc}; Euicheol Lim {Eui-cheol Lim Dblpifxffaa}; Kyoung Park {Kyoung Park Dblpabxcbac}
+@invited Introduction to SAPEON, an Inference Specific AI Accelerator and its Use Cases from Cloud to Automotive | Moo-Kyoung Chung {Moo-Kyoung Chung Dblpgexejfg}
+Mask-Net: A Hardware-efficient Object Detection Network with Masked Region Proposals | Hanqiu Chen {Hanqiu Chen Dblpddaxjiij}; Cong Hao {Cong Hao Dblpbcjxcafj}
+A Generic FPGA Accelerator Framework for Ultra-Fast GNN Inference | Rishov Sarkar {Rishov Sarkar Dblpdbcxejec}; Cong Hao {Cong Hao Dblpbcjxcafj}
+DynaaDCP: Dynamic Navigation of Autonomous Agents for Distributed Capture Processing | Sam Jijina {Sam Jijina Dblpchhxhhfh}; Ramyad Hadidi {Ramyad Hadidi Dblpbjjxhbhb}; Jun Chen; Zhen Jiang {Zhen Jiang Dblpfixbadd}; Ashutosh Dhekne {Ashutosh Dhekne Dblpjixhffe}; Hyesoon Kim {Hyesoon Kim Dblpihxfhed}
+@invited PIM and various Computational Memory Solutions | Eui-cheol Lim {Eui-cheol Lim Dblpifxffaa}
