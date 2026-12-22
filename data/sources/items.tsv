@@ -1,0 +1,71 @@
+# One row per programme item of DOSSA. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://prism.sejong.ac.kr/dossa-1/
+2018	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513	https://prism.sejong.ac.kr/dossa-1/
+2018	session	Programme		https://prism.sejong.ac.kr/dossa-1/
+2018	invited	DOM: Domain-Specific SoC Design for Self-Driving Technology	Shinpei Kato#87/7044	https://prism.sejong.ac.kr/dossa-1/
+2018	paper	DnnWeaver v2.0: From Tensors to FPGAs	Hardik Sharma#173/9814;Jongse Park#115/5952;Balavinayagam Samynathan#161/0182;Behnam Robatmili#16/2668;Shahrzad Mirkhani#02/4968;Hadi Esmaeilzadeh#00/809	https://prism.sejong.ac.kr/dossa-1/
+2018	paper	MLPAT: A Power, Area, Timing Modeling Framework for Machine Learning Accelerators	Tianqi Tang#160/1616-1;Sheng Li#23/3439-7;Yuan Xie#x/YuanXie;Norm Jouppi#j/NormanPJouppi	https://prism.sejong.ac.kr/dossa-1/
+2018	invited	Aerial Robotics for Computer Architects	Vijay Janapa Reddi#88/2610	https://prism.sejong.ac.kr/dossa-1/
+2018	paper	Autonomous Flight Simulation of Unmanned Aerial Vehicles with Deep-Q-Network	Jitae Yun#221/1163;Su-Kyung Yoon#122/8597;Shin-Dug Kim#46/1853	https://prism.sejong.ac.kr/dossa-1/
+2019	session	Organizers		https://prism.sejong.ac.kr/dossa-2/
+2019	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513	https://prism.sejong.ac.kr/dossa-2/
+2019	session	Programme		https://prism.sejong.ac.kr/dossa-2/
+2019	invited	Reducing software friction for heterogenous systems with Revere-AMU	Rob Dimond#44/3298	https://prism.sejong.ac.kr/dossa-2/
+2019	invited	Near data processing for AI & Big data – Data hierarchy	Eui-cheol Lim#85/5500	https://prism.sejong.ac.kr/dossa-2/
+2019	invited	Self-Aware Swarm Computing Architectures: Domain-Specific Applications	Pradip Bose#21/4612	https://prism.sejong.ac.kr/dossa-2/
+2019	invited	Real-Time Neural Network Inference at the Edge	Marat Dukhan#121/2427	https://prism.sejong.ac.kr/dossa-2/
+2019	invited	AI Engine in the Xilinx Adaptive Compute Acceleration Platform (ACAP)	Vinod Kathail#31/1947	https://prism.sejong.ac.kr/dossa-2/
+2021	session	Organizers		https://prism.sejong.ac.kr/dossa-3/
+2021	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513	https://prism.sejong.ac.kr/dossa-3/
+2021	session	Programme		https://prism.sejong.ac.kr/dossa-3/
+2021	talk	Challenges with On-Device ML at Scale	Dong Hyuk Woo#07/6993	https://prism.sejong.ac.kr/dossa-3/
+2021	talk	The eTIE Language Extension - Agile for Domain-Specific Accelerator Design	He Xiao#76/1021	https://prism.sejong.ac.kr/dossa-3/
+2021	talk	On-Device AI for Mobile and Consumer Devices: From DNN Model Compressions to Domain-Specific Accelerators	Daehyun Kim#	https://prism.sejong.ac.kr/dossa-3/
+2021	paper	STOMP: Agile Evaluation of Scheduling Policies in Heterogeneous Multi-Processors	Augusto Vega#58/8756;John-David Wellman#90/3715;Hubertus Franke#17/3453;Alper Buyuktosunoglu#18/2863;Pradip Bose#21/4612;Aporva Amarnath#204/4396;Hiwot Kassa#231/9495;Subhankar Pal#204/4330;Ronald Dreslinski#83/1613	https://prism.sejong.ac.kr/dossa-3/
+2021	paper	Secure and Resilient SoCs for Autonomous Vehicles	Pradip Bose#21/4612;Augusto Vega#58/8756;Sarita Adve#97/4181;Vikram Adve#78/4438;Sasa Misailovic#00/4734;Luca Carloni#181/2469-1;Ken Shepard#37/907;David Brooks#30/135;Vijay Janapa Reddi#88/2610;Gu-Yeon Wei#21/5583	https://prism.sejong.ac.kr/dossa-3/
+2022	session	Organizers		https://prism.sejong.ac.kr/dossa-4/
+2022	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513	https://prism.sejong.ac.kr/dossa-4/
+2022	session	Programme		https://prism.sejong.ac.kr/dossa-4/
+2022	invited	Wafer-Scale Processors for AI and HPC	Rob Schreiber#20/3019	https://prism.sejong.ac.kr/dossa-4/
+2022	invited	Tiny Machine Learning (TinyML) for Domain-Specific Systems	Vijay Janapa Reddi#88/2610	https://prism.sejong.ac.kr/dossa-4/
+2022	paper	Leveraging Routing Information to Enable Efficient Memory System Management of ScanMatch in Autonomous Vehicles	Hengyu Zhao#166/3338;Haolan Liu#243/7236;Pingfan Meng#124/7251;Yubo Zhang#35/3494-1;Michael Wu#;Tiancheng Lou#74/4677;Jishen Zhao#66/8314	https://prism.sejong.ac.kr/dossa-4/
+2022	paper	Accelerating Data Analytics near Memory: A k-NN Search Case Study	Minho Ha#203/8255;Jungmin Choi#68/8661;Donguk Moon#328/8616;Taeyoung Ahn#131/5440;Joonseop Sim#211/0052;Byungil Koh#328/8262;Euicheol Lim#85/5500;Kyoung Park#01/2102	https://prism.sejong.ac.kr/dossa-4/
+2022	invited	Introduction to SAPEON, an Inference Specific AI Accelerator and its Use Cases from Cloud to Automotive	Moo-Kyoung Chung#64/4956	https://prism.sejong.ac.kr/dossa-4/
+2022	paper	Mask-Net: A Hardware-efficient Object Detection Network with Masked Region Proposals	Hanqiu Chen#330/9889;Cong Hao#129/2059	https://prism.sejong.ac.kr/dossa-4/
+2022	paper	A Generic FPGA Accelerator Framework for Ultra-Fast GNN Inference	Rishov Sarkar#312/4942;Cong Hao#129/2059	https://prism.sejong.ac.kr/dossa-4/
+2022	paper	DynaaDCP: Dynamic Navigation of Autonomous Agents for Distributed Capture Processing	Sam Jijina#277/7757;Ramyad Hadidi#199/7171;Jun Chen#;Zhen Jiang#58/1033;Ashutosh Dhekne#98/7554;Hyesoon Kim#87/5743	https://prism.sejong.ac.kr/dossa-4/
+2022	invited	PIM and various Computational Memory Solutions	Eui-cheol Lim#85/5500	https://prism.sejong.ac.kr/dossa-4/
+2023	session	Organizers		https://prism.sejong.ac.kr/dossa-5/
+2023	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513;Jaewoong Sim [organizer]#25/10955	https://prism.sejong.ac.kr/dossa-5/
+2023	session	Programme		https://prism.sejong.ac.kr/dossa-5/
+2023	invited	Cost-effective GPT inference accelerator using AiM (SK hynix's PIM)	Eui-cheol Lim#85/5500	https://prism.sejong.ac.kr/dossa-5/
+2023	invited	Exploring Processing-in-Memory for memory-bound applications in computing systems	Byeongho Kim#223/4239	https://prism.sejong.ac.kr/dossa-5/
+2023	invited	Breaking Barriers: Embracing Machine Learning for the Next Generation of Domain Specific Accelerators	Amir Yazdanbakhsh#44/8745	https://prism.sejong.ac.kr/dossa-5/
+2024	session	Organizers		https://prism.sejong.ac.kr/dossa-6/
+2024	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513;Jaewoong Sim [organizer]#25/10955	https://prism.sejong.ac.kr/dossa-6/
+2024	session	Programme		https://prism.sejong.ac.kr/dossa-6/
+2024	invited	Understanding the limits of Data Movement Energy	Angshuman Parashar#11/5956	https://prism.sejong.ac.kr/dossa-6/
+2024	paper	Understanding and Characterization of Pangenomics	Noah Kaplan#312/6265;Yufeng Gu#253/2398;Reetuparna Das#41/1231	https://prism.sejong.ac.kr/dossa-6/
+2024	invited	Analog MVM Accelerators: Architectural Challenges and Opportunity	Ben Feinberg#217/0635	https://prism.sejong.ac.kr/dossa-6/
+2024	invited	On-Device Computing: Rain AI's Mission for Energy-Efficient AI Hardware	Ramyad Hadidi#199/7171	https://prism.sejong.ac.kr/dossa-6/
+2024	paper	NoC-level Threat Monitoring in Domain-Specific Heterogeneous SoCs with SoCurity	Naorin Hossain#270/3959;Alper Buyuktosunoglu#18/2863;John-David Wellman#90/3715;Pradip Bose#21/4612;Margaret Martonosi#m/MargaretMartonosi	https://prism.sejong.ac.kr/dossa-6/
+2024	paper	Towards Generalized On-Chip Communication for Programmable Accelerators in Heterogeneous Architectures	Joseph Zuckerman#274/0943;John-David Wellman#90/3715;Ajay Vanamali#382/8392;Manish Shankar#382/7591;Gabriele Tombesi#332/1862;Karthik Swaminathan#13/3711;Mohit Kapur#09/10926;Robert Philhower#49/4070;Pradip Bose#21/4612;Luca Carloni#181/2469-1	https://prism.sejong.ac.kr/dossa-6/
+2024	invited	Real-world Implementation and Future of AI Acceleration Systems based on Processing-in-Memory	Byeongho Kim#223/4239	https://prism.sejong.ac.kr/dossa-6/
+2025	session	Organizers		https://prism.sejong.ac.kr/dossa-7/
+2025	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513;Jaewoong Sim [organizer]#25/10955	https://prism.sejong.ac.kr/dossa-7/
+2025	session	Programme		https://prism.sejong.ac.kr/dossa-7/
+2025	keynote	Generative Optimization at Scale: Practical Techniques for Sustainable Hyperscale Operations	Amir Yazdanbakhsh#44/8745	https://prism.sejong.ac.kr/dossa-7/
+2025	keynote	The Era of Reasoning-Driven AI Models: Challenges and Opportunities in AI Computing	Dongsoo Lee#11/9680	https://prism.sejong.ac.kr/dossa-7/
+2025	keynote	Breaking the $/token barrier in LLM service: attention offloading with PIM-GPU heterogeneous system	Eui-cheol Lim#85/5500	https://prism.sejong.ac.kr/dossa-7/
+2025	invited	From Domain-Specific Architectures to Domain-Specific Systems in the Chiplet Era	Jiho Kim#50/5515	https://prism.sejong.ac.kr/dossa-7/
+2025	paper	Memoization: Accelerating MCD BNN by Attribution-Based Dynamic Precision Scaling	Huiwon Choi#416/6963;Myoungsoo Jung#115/6279	https://prism.sejong.ac.kr/dossa-7/
+2025	paper	Sargantana: An Open RISC-V Processor for HW/SW Co-Design of Domain-Specific Accelerators	Narcís Rodas#336/4956;Max Doblas#280/2410;Víctor Soria-Pardos#280/2111;Santiago Marco-Sola#146/3439;Miquel Moretó#80/1904	https://prism.sejong.ac.kr/dossa-7/
+2026	session	Organizers		https://prism.sejong.ac.kr/dossa-8/
+2026	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Gi-Ho Park [organizer]#34/513;Jaewoong Sim [organizer]#25/10955	https://prism.sejong.ac.kr/dossa-8/
+2026	session	Programme		https://prism.sejong.ac.kr/dossa-8/
+2026	invited	A Structured Approach to the Hardware/Software Co-Design of an AI-Accelerator	Joel S. Emer#73/2231	https://prism.sejong.ac.kr/dossa-8/
+2026	invited	Programming Furiosa RNGD	Jeehoon Kang#130/9065	https://prism.sejong.ac.kr/dossa-8/
+2026	paper	NCC-GNN: Near-Cache Compute for Efficient Graph Neural Network Acceleration on GPUs	Cory Davis#49/10467;Patrick Stockton#;Jeeho Ryoo#121/2281;Eugene John#20/1517	https://prism.sejong.ac.kr/dossa-8/
+2026	invited	Rethinking What AI Hardware Needs to Remember	Daichi Fujiki#177/7185	https://prism.sejong.ac.kr/dossa-8/
+2026	paper	Evaluating Warp Schedulers for Graphics Workloads	Aurora Tomás#392/3378;Juan L. Aragón#75/5591;Antonio González#g/AntonioGonzalez1	https://prism.sejong.ac.kr/dossa-8/

@@ -1,0 +1,11 @@
+# DOSSA 2021 (3rd DOSSA), held with HPCA 2021
+# source: https://prism.sejong.ac.kr/dossa-3/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Gi-Ho Park {Gi-Ho Park Dblpdexfbd} [organizer]
+@session Programme | 
+@talk Challenges with On-Device ML at Scale | Dong Hyuk Woo {Dong Hyuk Woo Dblpahxgjjd}
+@talk The eTIE Language Extension - Agile for Domain-Specific Accelerator Design | He Xiao {He Xiao Dblphgxbacb}
+@talk On-Device AI for Mobile and Consumer Devices: From DNN Model Compressions to Domain-Specific Accelerators | Daehyun Kim
+STOMP: Agile Evaluation of Scheduling Policies in Heterogeneous Multi-Processors | Augusto Vega {Augusto Vega Dblpfixihfg}; John-David Wellman {John-David Wellman Dblpjaxdhbf}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Aporva Amarnath {Aporva Amarnath Dblpcaexedjg}; Hiwot Kassa {Hiwot Kassa Dblpcdbxjejf}; Subhankar Pal {Subhankar Pal Dblpcaexedda}; Ronald Dreslinski {Ronald Dreslinski Dblpidxbgbd}
+Secure and Resilient SoCs for Autonomous Vehicles | Pradip Bose {Pradip Bose Dblpcbxegbc}; Augusto Vega {Augusto Vega Dblpfixihfg}; Sarita Adve {Sarita Adve Dblpjhxebib}; Vikram Adve {Vikram Adve Dblphixeedi}; Sasa Misailovic {Sasa Misailovic Dblpaaxehde}; Luca Carloni {Luca Carloni Dblpbibxcegjyb}; Ken Shepard {Ken Shepard Dblpdhxjah}; David Brooks {David Brooks Dblpdaxbdf}; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}; Gu-Yeon Wei {Gu-Yeon Wei Dblpcbxffid}

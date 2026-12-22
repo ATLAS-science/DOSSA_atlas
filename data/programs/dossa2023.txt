@@ -1,0 +1,10 @@
+# DOSSA 2023 (5th DOSSA), held with ISCA 2023
+# source: https://prism.sejong.ac.kr/dossa-5/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Gi-Ho Park {Gi-Ho Park Dblpdexfbd} [organizer]; Jaewoong Sim {Jaewoong Sim Dblpcfxbajff} [organizer]
+@session Programme | 
+@invited Cost-effective GPT inference accelerator using AiM (SK hynix's PIM) | Eui-cheol Lim {Eui-cheol Lim Dblpifxffaa}
+@invited Exploring Processing-in-Memory for memory-bound applications in computing systems | Byeongho Kim {Byeongho Kim Dblpccdxecdj}
+@invited Breaking Barriers: Embracing Machine Learning for the Next Generation of Domain Specific Accelerators | Amir Yazdanbakhsh {Amir Yazdanbakhsh Dblpeexihef}

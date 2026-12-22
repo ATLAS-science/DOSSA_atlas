@@ -1,0 +1,13 @@
+# DOSSA 2024 (6th DOSSA), held with ISCA 2024
+# source: https://prism.sejong.ac.kr/dossa-6/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Gi-Ho Park {Gi-Ho Park Dblpdexfbd} [organizer]; Jaewoong Sim {Jaewoong Sim Dblpcfxbajff} [organizer]
+@session Programme | 
+@invited Understanding the limits of Data Movement Energy | Angshuman Parashar {Angshuman Parashar Dblpbbxfjfg}
+Understanding and Characterization of Pangenomics | Noah Kaplan {Noah Kaplan Dblpdbcxgcgf}; Yufeng Gu {Yufeng Gu Dblpcfdxcdji}; Reetuparna Das {Reetuparna Das Dblpebxbcdb}
+@invited Analog MVM Accelerators: Architectural Challenges and Opportunity | Ben Feinberg {Ben Feinberg Dblpcbhxagdf}
+@invited On-Device Computing: Rain AI's Mission for Energy-Efficient AI Hardware | Ramyad Hadidi {Ramyad Hadidi Dblpbjjxhbhb}
+NoC-level Threat Monitoring in Domain-Specific Heterogeneous SoCs with SoCurity | Naorin Hossain {Naorin Hossain Dblpchaxdjfj}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; John-David Wellman {John-David Wellman Dblpjaxdhbf}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+Towards Generalized On-Chip Communication for Programmable Accelerators in Heterogeneous Architectures | Joseph Zuckerman {Joseph Zuckerman Dblpchexajed}; John-David Wellman {John-David Wellman Dblpjaxdhbf}; Ajay Vanamali {Ajay Vanamali Dblpdicxidjc}; Manish Shankar {Manish Shankar Dblpdicxhfjb}; Gabriele Tombesi {Gabriele Tombesi Dblpddcxbigc}; Karthik Swaminathan {Karthik Swaminathan Dblpbdxdhbb}; Mohit Kapur {Mohit Kapur Dblpajxbajcg}; Robert Philhower {Robert Philhower Dblpejxeaha}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Luca Carloni {Luca Carloni Dblpbibxcegjyb}
+@invited Real-world Implementation and Future of AI Acceleration Systems based on Processing-in-Memory | Byeongho Kim {Byeongho Kim Dblpccdxecdj}

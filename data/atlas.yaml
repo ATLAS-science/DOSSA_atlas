@@ -1,0 +1,22 @@
+# Settings of the DOSSA atlas. Read by tools/build_atlas.py.
+id: dossa
+short: "DOSSA"
+name: "International Workshop on Domain Specific System Architecture"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DOSSA_atlas
+site: https://atlas-science.github.io/DOSSA_atlas/
+intro: >-
+  Every circle is a person who took part in DOSSA, the International Workshop on Domain Specific System Architecture:
+  a workshop on machines made for one kind of work, such as driving a car or running a neural network.
+  It meets with MICRO, ISCA or HPCA, three conferences on computer architecture.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://prism.sejong.ac.kr/dossa-1/, https://prism.sejong.ac.kr/dossa-2/, https://prism.sejong.ac.kr/dossa-3/, https://prism.sejong.ac.kr/dossa-4/, https://prism.sejong.ac.kr/dossa-5/, https://prism.sejong.ac.kr/dossa-6/, https://prism.sejong.ac.kr/dossa-7/, https://prism.sejong.ac.kr/dossa-8/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
